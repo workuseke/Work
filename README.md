@@ -5,7 +5,7 @@
 
 <p align="center"><img src="https://JPEGenc.github.io/JPEGenc/JPEGenc.png" /></p>
 
-# JPEGenc
+# Work
 <a href="https://JPEGenc.org">JPEGenc</a> is a rogue Access Point framework for conducting red team engagements or Wi-Fi security testing. Using JPEGenc, penetration testers can easily achieve a man-in-the-middle position against wireless clients by performing targeted Wi-Fi association attacks. JPEGenc can be further used to mount victim-customized web phishing attacks against the connected clients in order to capture credentials (e.g. from third party login pages or WPA/WPA2 Pre-Shared Keys) or infect the victim stations with malwares.
 
 JPEGenc is...
